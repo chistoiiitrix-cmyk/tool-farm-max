@@ -1,0 +1,35 @@
+[
+  {
+    "user_id": "12345",
+    "username": "testuser",
+    "text": "Сделайте инструмент для удаления дубликатов в Notion и пак сторис для кофейни",
+    "date": "2026-07-10T15:40:32.404143",
+    "type": "idea",
+    "votes": 1,
+    "implemented": true,
+    "implemented_slug": "tool-6301",
+    "notified": true
+  },
+  {
+    "user_id": "12346",
+    "username": "user2",
+    "text": "Сделайте инструмент для удаления дубликатов в Notion",
+    "date": "2026-07-10T15:40:32.404298",
+    "type": "idea",
+    "votes": 1,
+    "implemented": true,
+    "implemented_slug": "tool-6301",
+    "notified": true
+  },
+  {
+    "user_id": "12347",
+    "username": "user3",
+    "text": "Нужен пак лого для автосервиса",
+    "date": "2026-07-10T15:40:32.404479",
+    "type": "idea",
+    "votes": 1,
+    "implemented": true,
+    "implemented_slug": "tool-6301",
+    "notified": true
+  }
+]

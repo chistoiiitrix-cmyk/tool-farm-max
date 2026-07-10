@@ -1,0 +1,14 @@
+[
+  {
+    "ad_id": "ad_20260710155946_12345",
+    "user_id": "12345",
+    "username": "test",
+    "text": "Продаю курс по Photoshop — 50% скидка, 1500 инструментов в комплекте",
+    "link": "https://example.com/course",
+    "photo_file_id": "",
+    "status": "pending_admin",
+    "auto_check": "OK",
+    "date": "2026-07-10T15:59:46.284582",
+    "moderated_by": null
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-10",
+  "top_niche": "trending",
+  "niche_counts": {
+    "trending": 5
+  },
+  "trends": [
+    {
+      "keyword": "quadrf can spot drones and see wifi through my wall",
+      "niche_id": "trending",
+      "source": "hackernews",
+      "date": "2026-07-10"
+    },
+    {
+      "keyword": "snails' teeth beats spider silk as nature's strongest materi",
+      "niche_id": "trending",
+      "source": "hackernews",
+      "date": "2026-07-10"
+    },
+    {
+      "keyword": "a love letter to flashcards",
+      "niche_id": "trending",
+      "source": "hackernews",
+      "date": "2026-07-10"
+    },
+    {
+      "keyword": "late bronze age collapse",
+      "niche_id": "trending",
+      "source": "hackernews",
+      "date": "2026-07-10"
+    },
+    {
+      "keyword": "lost city discovered beneath egypt's desert with ancient chu",
+      "niche_id": "trending",
+      "source": "hackernews",
+      "date": "2026-07-10"
+    }
+  ]
+}
